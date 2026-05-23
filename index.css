@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;  
+    align-items: center;    
+    background: linear-gradient(135deg, #00ff87, #60efff, #eff0f3);
+}
+.todo {
+    width: 400px;
+    margin: 50px auto;
+    padding: 25px;
+     background: linear-gradient(135deg, #696868, #ebe8e8);
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    transition: 0.3s;
+   
+}
+.todo:hover{
+  background: linear-gradient(135deg, #343434, #f0eff1);
+  transform: translateY(-3px);
+   box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  
+}
+.todo div {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+ol {
+    margin-top: 25px;
+    padding-left: 20px;
+}
+
+li {
+    list-style: none;
+    background: #e4e4e6;
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    justify-content: space-between;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+
+.text {
+    flex: 1;
+    font-size: 16px;
+    color: #333;
+}
+
+button {
+    padding: 12px 22px;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+
+.delete-button{
+  background: linear-gradient(135deg, #ad0c0c, #bb8e94);
+}
+.up-button{
+  background: linear-gradient(135deg, #4ce2d8, #21c483);
+}
+.down-button{
+  background: linear-gradient(135deg, #27a7d2, #74928a);
+}
+
+
+
+.todo input {
+    flex: 1;
+    padding: 12px 14px;
+    font-size: 15px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #6a11cb;
+    box-shadow: 0 0 8px rgba(106, 17, 203, 0.3);
+}
+
+.todo h1 {
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 26px;
+}
